@@ -1,0 +1,212 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+}
+.titlecontainer{
+
+    background-color: #870a0a;
+    margin-bottom: 40px;
+}
+.mainTitle{
+
+    text-align: center;
+    font-size: 80px;
+    font-weight: bold;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 10px;
+    color: #debfbf;
+}
+
+.subtitles{
+    margin-top: 40px;
+    margin-bottom: 30px;
+    margin-left: 25%;
+    font-size: 40px;
+    color: brown;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+    
+}
+
+.modern-input {
+    margin: 10px;
+    width: 210px;
+    height: 50px;
+    border: 5px solid transparent;
+    border-radius: 30px;
+
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(
+            to bottom,
+            rgb(227, 213, 255),
+            rgb(255, 231, 231)
+        ) border-box;
+
+    outline: none;
+    caret-color: rgb(255, 81, 0);
+    padding-left: 15px;
+    letter-spacing: 0.8px;
+    color: rgb(19, 19, 19);
+    font-size: 13.4px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.075);
+    box-sizing: border-box;
+}
+
+.light-select {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 210px;
+    height: 45px;
+    padding: 8px 40px 8px 15px;
+
+    background-color: #f3edff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b5b85' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 18px;
+
+    border: 1px solid #ded1f5;
+    border-radius: 25px;
+    color: #30283b;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.075);
+    transition: 300ms;
+}
+
+.light-select:hover {
+    background-color: #e9dfff;
+    border-color: #c6b1ed;
+}
+
+.light-select:focus {
+    outline: none;
+    border-color: #b69ae8;
+    box-shadow: 0 0 0 3px rgba(182, 154, 232, 0.25);
+}
+
+.light-select option {
+    background-color: #ffffff;
+    color: #30283b;
+}
+
+.glow-input {
+    margin-left: 5px;
+    width: 100px;
+    height: 34px;
+    padding: 0 15px;
+    border: 2px solid #bf46ff;
+    border-radius: 30px;
+    background: linear-gradient(120deg, #ffe1ed, #f0e0ff, #d9f5ff);
+    color: #252525;
+    outline: none;
+    transition: 0.3s;
+}
+
+.glow-input:focus {
+    box-shadow: 0 0 10px #bf46ff;
+}
+
+.cusbtncontainer{
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.custxtcontainer{
+    align-items: center;
+    text-align: center;
+     margin-left: 90px;
+     
+}
+
+.striped-table {
+    align-items: center;
+    text-align: center;
+    width: 60%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 3px solid #cc41b5;
+    border-radius: 12px;
+    overflow: hidden;
+    font-size: 18px;
+    color: #30283b;
+    background: white;
+}
+
+.striped-table th,
+.striped-table td {
+    padding: 10px 15px;
+    text-align: left;
+    white-space: nowrap;
+    color: #30283b;
+    border-bottom: 1px solid #ded1f5;
+}
+
+.striped-table th {
+    background: #e9dfff;
+    font-weight: 600;
+}
+
+.striped-table td:nth-child(odd) {
+    background: #f3edff;
+}
+
+.striped-table td:nth-child(even) {
+    background: #ffffff;
+}
+
+.striped-table tbody tr:hover td {
+    background: #e9dfff;
+    transition: 0.2s;
+}
+
+.striped-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table-wrapper {
+    
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    margin-left: 20%;
+}
+
+
+  hr {
+    border: 0;
+    height: 2px;
+    background: #ded1f5;
+}
+
+.foodnames{
+    text-align: center;
+    color: #870a0a;
+    font-size: 25px;
+    margin: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.cusName{
+    margin-left: 21%;
+    margin-bottom: 20px;
+    color: #870a0a;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.thankyou{
+    text-align: center;
+    color: #870a0a;
+    font-size: 50px;
+    margin: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.credit{
+    text-align: center;
+    color: #9c0050;
+}

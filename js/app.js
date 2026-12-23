@@ -19,22 +19,22 @@ function addItem() {
 function loadItemTable() {
 
     let tblbodyBurger = `<tr>
-            <td>ItemId</td>
-            <td>Name</td>
-            <td>Category</td>
-            <td>Price</td>
+            <th>ItemId</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
         </tr>`;
     let tblbodyFry = `<tr>
-            <td>ItemId</td>
-            <td>Name</td>
-            <td>Category</td>
-            <td>Price</td>
+            <th>ItemId</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
         </tr>`;
     let tblbodyDrink = `<tr>
-            <td>ItemId</td>
-            <td>Name</td>
-            <td>Category</td>
-            <td>Price</td>
+            <th>ItemId</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
         </tr>`;
 
     itemList.forEach(item => {
@@ -46,7 +46,7 @@ function loadItemTable() {
             <td>${item.id}</td>
             <td>${item.name}</td>
             <td>${item.category}</td>
-            <td>${item.price}</td>
+            <td>Rs.${item.price}</td>
         </tr>
         
         
@@ -58,7 +58,7 @@ function loadItemTable() {
             <td>${item.id}</td>
             <td>${item.name}</td>
             <td>${item.category}</td>
-            <td>${item.price}</td>
+            <td>Rs.${item.price}</td>
         </tr>
         
         
@@ -71,7 +71,7 @@ function loadItemTable() {
             <td>${item.id}</td>
             <td>${item.name}</td>
             <td>${item.category}</td>
-            <td>${item.price}</td>
+            <td>Rs.${item.price}</td>
         </tr>
         
         
@@ -165,10 +165,10 @@ function hideCusTable() {
 
 function loadCusTable() {
     let tblbodCus = `<tr>
-            <td>CustomerId</td>
-            <td>Name</td>
-            <td>Phone</td>
-            <td>Address</td>
+            <th>CustomerId</th>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Address</th>
         </tr>`;
     customerList.forEach(cus => {
         tblbodCus += `
@@ -257,12 +257,12 @@ function addOrder() {
 
 function loadOrderTable() {
     let tblbodyOrder = `<tr>
-            <td>OrderId</td>
-            <td>CustomerId</td>
-            <td>ItemId</td>
-            <td>ItemName</td>
-            <td>Price</td>
-            <td>qty</td>
+            <th>OrderId</th>
+            <th>CustomerId</th>
+            <th>ItemId</th>
+            <th>ItemName</th>
+            <th>Price</th>
+            <th>qty</th>
         </tr>`;
     orderList.forEach(order => {
 
@@ -275,7 +275,7 @@ function loadOrderTable() {
             <td>${order.cusid}</td>
             <td>${order.itemid}</td>
             <td>${item.name}</td>
-            <td>${item.price}</td>
+            <td>Rs.${item.price}</td>
             <td>${order.qty}</td>
 
         </tr>
@@ -346,15 +346,15 @@ function generateBill() {
     let customerid = document.getElementById("txtCId4bill").value;
     let cust = customerList.find(fcus => fcus.id == customerid);
 
-    document.getElementById("cusName").innerHTML = `<h2 id="cusName">Customer Name: ${cust.name}</h2>`;
+    document.getElementById("cusName").innerHTML = `<h2 id="cusName" class="cusName">Customer Name: ${cust.name}</h2>`;
 
 
     let tblbodyBill = `<tr>
-            <td>ItemId</td>
-            <td>ItemName</td>
-            <td>UnitPrice</td>
-            <td>qty</td>
-            <td>Price</td>
+            <th>ItemId</th>
+            <th>ItemName</th>
+            <th>UnitPrice</th>
+            <th>qty</th>
+            <th>Price</th>
         </tr>`;
     let total = 0;
     orderList.forEach(order => {
@@ -367,9 +367,9 @@ function generateBill() {
         <tr>
             <td>${order.itemid}</td>
             <td>${item.name}</td>
-            <td>${item.price}</td>
-            <td>${order.qty}</td>
-            <td>${item.price * order.qty}</td>
+            <td>Rs.${item.price}</td>
+            <td>Rs.${order.qty}</td>
+            <td>Rs.${item.price * order.qty}</td>
 
         </tr>
         `

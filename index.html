@@ -10,78 +10,114 @@
 
 <body>
 
-    <h1>Food Items</h1>
+    <div class="titlecontainer"><h1 class="mainTitle">Grill Master</h1></div>
 
-    <input type="text" placeholder="item ID" id="txtItemId">
-    <input type="text" placeholder="name" id="txtItemName">
-    <select name="category" id="category">
-        <option value="">category</option>
-        <option value="burger" selected>Burger</option>
-        <option value="fry">Fry</option>
-        <option value="drink">Drink</option>
-    </select>
-    <input type="text" placeholder="price" id="txtItemPrice">
-     <br>
+    <h1 class="subtitles">Food Items</h1>
 
-     <input type="button" value="add" onclick="addItem()">
-     <input type="button" value="search" onclick="searchItem()">
-     <input type="button" value="update" onclick="updateItem()">
-     <input type="button" value="delete" onclick="deleteItem()">
-     <input type="button" value="clear" onclick="clearItems()">
-     <input type="button" value="view" onclick="loadItemTable()">
-     <hr>
-     <h3>Burgers</h3>
-     <table border="1" id="tblItemsBurger"></table>
-     <h3>Frys</h3>
-     <table border="1" id="tblItemsFry"></table>
-     <h3>Drinks</h3>
-     <table border="1" id="tblItemsDrink"></table>
+    <div class="custxtcontainer">
+        <input type="text" placeholder="item ID" id="txtItemId" class="modern-input">
+        <input type="text" placeholder="name" id="txtItemName" class="modern-input">
+        <select name="category" id="category" class="light-select">
+            <option value="">category</option>
+            <option value="burger" selected>Burger</option>
+            <option value="fry">Fry</option>
+            <option value="drink">Drink</option>
+        </select>
+        <input type="text" placeholder="price" id="txtItemPrice" class="modern-input">
+    </div>
+    <br>
 
-     <hr>
+    <div class="cusbtncontainer">
+        <input type="button" value="add" onclick="addItem()" class="glow-input">
+        <input type="button" value="search" onclick="searchItem()" class="glow-input">
+        <input type="button" value="update" onclick="updateItem()" class="glow-input">
+        <input type="button" value="delete" onclick="deleteItem()" class="glow-input">
+        <input type="button" value="clear" onclick="clearItems()" class="glow-input">
+        <input type="button" value="view" onclick="loadItemTable()" class="glow-input">
+    </div>
+    <hr>
+    <h3 class="foodnames">Burgers</h3>
+    <div class="table-wrapper">
+        <table border="2" id="tblItemsBurger" class="striped-table"></table>
+    </div>
+    <h3 class="foodnames">Fries</h3>
+    <div class="table-wrapper">
+        <table border="1" id="tblItemsFry" class="striped-table"></table>
+    </div>
+    <h3 class="foodnames">Drinks</h3>
+    <div class="table-wrapper">
+        <table border="1" id="tblItemsDrink" class="striped-table"></table>
+    </div>
+<br><br>
+    <hr>
 
-    <h1>Customers</h1>
-    <input type="text" placeholder="Customer ID" id="txtCusId">
-    <input type="text" placeholder="name" id="txtCusName">
-    <input type="text" placeholder="phone" id="txtCusPhone">
-    <input type="text" placeholder="address" id="txtCusAddress">
-     <br>
+    <h1 class="subtitles">Customers</h1>
+    <div class="custxtcontainer">
+        <input type="text" placeholder="Customer ID" id="txtCusId" class="modern-input">
+        <input type="text" placeholder="name" id="txtCusName" class="modern-input">
+        <input type="text" placeholder="phone" id="txtCusPhone" class="modern-input">
+        <input type="text" placeholder="address" id="txtCusAddress" class="modern-input">
+    </div>
+    <br>
 
-     <input type="button" value="add" onclick="addCustomer()">
-     <input type="button" value="search" onclick="searchCustomer()">
-     <input type="button" value="update" onclick="updateCustomer()">
-     <input type="button" value="delete" onclick="deleteCustomer()">
-     <input type="button" value="clear" onclick="clearCus()">
-     <input type="button" value="view" onclick="loadCusTable()">
-     <input type="button" value="hide" onclick="hideCusTable()">
-     
-     <hr>
-     <table border="1" id="tblCustomer"></table>
+    <div class="cusbtncontainer">
+        <input type="button" value="add" onclick="addCustomer()" class="glow-input">
+        <input type="button" value="search" onclick="searchCustomer()" class="glow-input">
+        <input type="button" value="update" onclick="updateCustomer()" class="glow-input">
+        <input type="button" value="delete" onclick="deleteCustomer()" class="glow-input">
+        <input type="button" value="clear" onclick="clearCus()" class="glow-input">
+        <input type="button" value="view" onclick="loadCusTable()" class="glow-input">
+        <input type="button" value="hide" onclick="hideCusTable()" class="glow-input">
+    </div>
 
     <hr>
-    <h1>Place Order</h1>
+    <div class="table-wrapper">
+        <table border="1" id="tblCustomer" class="striped-table"></table>
+    </div>
 
-    <input type="text" placeholder="Order ID" id="txtOrderId">
-    <input type="text" placeholder="Customer ID" id="txtCId">
-    <input type="text" placeholder="ItemId" id="txtIId">
-    <input type="text" placeholder="qty" id="txtOrderqty">
-     <br>
+    <hr>
+    <h1 class="subtitles">Place Order</h1>
 
-     <input type="button" value="add" onclick="addOrder()">
-     <input type="button" value="search" onclick="searchOrder()">
-     <input type="button" value="update" onclick="updateOrder()">
-     <input type="button" value="delete" onclick="deleteOrder()">
-     <input type="button" value="clear" onclick="clearOrder()">
-     <input type="button" value="view" onclick="loadOrderTable()">
+    <div class="custxtcontainer">
+        <input type="text" placeholder="Order ID" id="txtOrderId" class="modern-input">
+        <input type="text" placeholder="Customer ID" id="txtCId" class="modern-input">
+        <input type="text" placeholder="ItemId" id="txtIId" class="modern-input">
+        <input type="text" placeholder="qty" id="txtOrderqty" class="modern-input">
+    </div>
+    <br>
 
-     <table border="1" id="tblOrder"></table>
+    <div class="cusbtncontainer">
+        <input type="button" value="add" onclick="addOrder()" class="glow-input">
+        <input type="button" value="search" onclick="searchOrder()" class="glow-input">
+        <input type="button" value="update" onclick="updateOrder()" class="glow-input">
+        <input type="button" value="delete" onclick="deleteOrder()" class="glow-input">
+        <input type="button" value="clear" onclick="clearOrder()" class="glow-input">
+        <input type="button" value="view" onclick="loadOrderTable()" class="glow-input">
+    </div>
 
-     <hr>
-     <input type="text" placeholder="Customer ID" id="txtCId4bill">
-     <input type="button" value="GenarateBill " onclick="generateBill()">
-      <h1>Bill</h1>
-      <h2 id="cusName">Customer Name: </h2>
-      <table border="1" id="tblbill"></table>
+    <div class="table-wrapper">
+        <table border="1" id="tblOrder" class="striped-table"></table>
+    </div>
 
+    <hr>
+    <div class="custxtcontainer">
+        <input type="text" placeholder="Customer ID" id="txtCId4bill" class="modern-input">
+        <input type="button" value="GenarateBill " onclick="generateBill()" class="glow-input">
+    </div>
+    <h1 class="subtitles">Bill</h1>
+    <h2 id="cusName" class="cusName">Customer Name: </h2>
+    <div class="table-wrapper">
+        <table border="1" id="tblbill" class="striped-table"></table>
+    </div>
+    <br>
+    <br>
+    <br>
+
+    <h2 class="thankyou">Thank You Shopping With Us.... </h2>
+    <br>
+
+
+    <p class="credit">Mahoga Yasmith</p>
 
     <script src="/js/app.js"></script>
 </body>
