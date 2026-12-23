@@ -113,15 +113,15 @@ function searchItem() {
 
 }
 
-function updateItem(){
+function updateItem() {
     let itemid = document.getElementById("txtItemId").value;
 
     let item = itemList.find(fitem => fitem.id == itemid);
 
     if (item) {
-        item.name=document.getElementById("txtItemName").value;
-        item.category=document.getElementById("category").value ;
-        item.price=document.getElementById("txtItemPrice").value ;
+        item.name = document.getElementById("txtItemName").value;
+        item.category = document.getElementById("category").value;
+        item.price = document.getElementById("txtItemPrice").value;
         localStorage.setItem("itemList", JSON.stringify(itemList));
         loadItemTable();;
     } else {
@@ -132,15 +132,15 @@ function updateItem(){
 
 }
 
-function deleteItem(){
+function deleteItem() {
     let itemid = document.getElementById("txtItemId").value;
-    let index=itemList.findIndex(i=>i.id==itemid);
+    let index = itemList.findIndex(i => i.id == itemid);
 
-    if(index!==-1){
-        itemList.splice(index,1);
+    if (index !== -1) {
+        itemList.splice(index, 1);
         localStorage.setItem("itemList", JSON.stringify(itemList));
         loadItemTable();;
-    }else{
+    } else {
         alert("item not found");
     }
 }
@@ -156,22 +156,22 @@ function addCustomer() {
     }
     customerList.push(customer);
     localStorage.setItem("customerList", JSON.stringify(customerList));
-    
+
 }
 
-function hideCusTable(){
+function hideCusTable() {
     document.getElementById("tblCustomer").innerHTML = "";
 }
 
-function loadCusTable(){
-        let tblbodCus = `<tr>
+function loadCusTable() {
+    let tblbodCus = `<tr>
             <td>CustomerId</td>
             <td>Name</td>
             <td>Phone</td>
             <td>Address</td>
         </tr>`;
-        customerList.forEach(cus => {
-            tblbodCus += `
+    customerList.forEach(cus => {
+        tblbodCus += `
         
         <tr>
             <td>${cus.id}</td>
@@ -206,15 +206,15 @@ function searchCustomer() {
 
 }
 
-function updateCustomer(){
+function updateCustomer() {
     let cusid = document.getElementById("txtCusId").value;
 
     let customer = customerList.find(fcus => fcus.id == cusid);
 
     if (customer) {
-        customer.name=document.getElementById("txtCusName").value;
-        customer.phone=document.getElementById("txtCusPhone").value;
-        customer.address=document.getElementById("txtCusAddress").value;
+        customer.name = document.getElementById("txtCusName").value;
+        customer.phone = document.getElementById("txtCusPhone").value;
+        customer.address = document.getElementById("txtCusAddress").value;
 
         localStorage.setItem("customerList", JSON.stringify(customerList));
         loadCusTable();;
@@ -226,15 +226,15 @@ function updateCustomer(){
 
 }
 
-function deleteCustomer(){
+function deleteCustomer() {
     let cusid = document.getElementById("txtCusId").value;
-    let index=customerList.findIndex(i=>i.id==cusid);
+    let index = customerList.findIndex(i => i.id == cusid);
 
-    if(index!==-1){
-        customerList.splice(index,1);
+    if (index !== -1) {
+        customerList.splice(index, 1);
         localStorage.setItem("customerList", JSON.stringify(customerList));
         loadCusTable();;
-    }else{
+    } else {
         alert("customer not found");
     }
 }
@@ -251,12 +251,12 @@ function addOrder() {
     orderList.push(order);
     localStorage.setItem("orderList", JSON.stringify(orderList));
     loadOrderTable();
-    
+
 }
 
 
-function loadOrderTable(){
-        let tblbodyOrder = `<tr>
+function loadOrderTable() {
+    let tblbodyOrder = `<tr>
             <td>OrderId</td>
             <td>CustomerId</td>
             <td>ItemId</td>
@@ -264,11 +264,11 @@ function loadOrderTable(){
             <td>Price</td>
             <td>qty</td>
         </tr>`;
-        orderList.forEach(order => {
-            
-            let item = itemList.find(fitem => fitem.id == order.itemid);
-            
-            tblbodyOrder += `
+    orderList.forEach(order => {
+
+        let item = itemList.find(fitem => fitem.id == order.itemid);
+
+        tblbodyOrder += `
         
         <tr>
             <td>${order.id}</td>
@@ -287,54 +287,104 @@ function loadOrderTable(){
 
 function clearOrder() {
     localStorage.clear();
-    customerList = [];
-    document.getElementById("tblCustomer").innerHTML = "";
+    orderList = [];
+    document.getElementById("tblOrder").innerHTML = "";
 }
 
 function searchOrder() {
-    let cusid = document.getElementById("txtCusId").value;
+    let orderid = document.getElementById("txtOrderId").value;
 
-    let customer = customerList.find(fcus => fcus.id == cusid);
+    let order = orderList.find(forder => forder.id == orderid);
 
-    if (customer) {
-        document.getElementById("txtCusName").value = customer.name;
-        document.getElementById("txtCusPhone").value = customer.phone;
-        document.getElementById("txtCusAddress").value = customer.address;
+    if (order) {
+        document.getElementById("txtCId").value = order.cusid;
+        document.getElementById("txtIId").value = order.itemid;
+        document.getElementById("txtOrderqty").value = order.qty;
     } else {
-        alert("Customer not found...");
+        alert("order not found...");
     }
 
 }
 
-function updateOrder(){
-    let cusid = document.getElementById("txtCusId").value;
+function updateOrder() {
+    let orderid = document.getElementById("txtOrderId").value;
 
-    let customer = customerList.find(fcus => fcus.id == cusid);
+    let order = orderList.find(forder => forder.id == orderid);
 
-    if (customer) {
-        customer.name=document.getElementById("txtCusName").value;
-        customer.phone=document.getElementById("txtCusPhone").value;
-        customer.address=document.getElementById("txtCusAddress").value;
+    if (order) {
+        order.cusid = document.getElementById("txtCId").value;
+        order.itemid = document.getElementById("txtIId").value;
+        order.qty = document.getElementById("txtOrderqty").value;
 
-        localStorage.setItem("customerList", JSON.stringify(customerList));
-        loadCusTable();;
+        localStorage.setItem("orderList", JSON.stringify(orderList));
+        loadOrderTable();
     } else {
-        alert("Customer not found...");
+        alert("Order not found...");
     }
 
 
 
 }
 
-function deleteOrder(){
-    let cusid = document.getElementById("txtCusId").value;
-    let index=customerList.findIndex(i=>i.id==cusid);
+function deleteOrder() {
+    let orderid = document.getElementById("txtOrderId").value;
+    let index = orderList.findIndex(i => i.id == orderid);
 
-    if(index!==-1){
-        customerList.splice(index,1);
-        localStorage.setItem("customerList", JSON.stringify(customerList));
-        loadCusTable();;
-    }else{
-        alert("customer not found");
+    if (index !== -1) {
+        orderList.splice(index, 1);
+        localStorage.setItem("orderList", JSON.stringify(orderList));
+        loadOrderTable();
+    } else {
+        alert("order not found");
     }
+}
+
+// Bill--------------------
+
+function generateBill() {
+
+    let customerid = document.getElementById("txtCId4bill").value;
+    let cust = customerList.find(fcus => fcus.id == customerid);
+
+    document.getElementById("cusName").innerHTML = `<h2 id="cusName">Customer Name: ${cust.name}</h2>`;
+
+
+    let tblbodyBill = `<tr>
+            <td>ItemId</td>
+            <td>ItemName</td>
+            <td>UnitPrice</td>
+            <td>qty</td>
+            <td>Price</td>
+        </tr>`;
+    let total = 0;
+    orderList.forEach(order => {
+
+        let item = itemList.find(fitem => fitem.id == order.itemid);
+
+        if (order.cusid == customerid) {
+            tblbodyBill += `
+        
+        <tr>
+            <td>${order.itemid}</td>
+            <td>${item.name}</td>
+            <td>${item.price}</td>
+            <td>${order.qty}</td>
+            <td>${item.price * order.qty}</td>
+
+        </tr>
+        `
+            total += item.price * order.qty;
+
+
+        }
+    });
+
+    tblbodyBill += `
+        <tr>
+            <td colspan="4">total</td>
+            <td>${total}</td>
+        </tr>
+    `;
+    document.getElementById("tblbill").innerHTML = tblbodyBill;
+
 }
