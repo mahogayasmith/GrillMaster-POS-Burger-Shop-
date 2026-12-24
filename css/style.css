@@ -1,32 +1,34 @@
-*{
-    padding: 0px;
-    margin: 0px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
-.titlecontainer{
 
+body {
+    width: 100%;
+    background-color: #fff4e6;
+}
+
+.titlecontainer {
     background-color: #870a0a;
     margin-bottom: 40px;
 }
-.mainTitle{
 
+.mainTitle {
     text-align: center;
     font-size: 80px;
     font-weight: bold;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     letter-spacing: 10px;
-    color: #debfbf;
+    color: #fff4e6;
 }
 
-.subtitles{
+.subtitles {
     margin-top: 40px;
     margin-bottom: 30px;
     margin-left: 25%;
     font-size: 40px;
-    color: brown;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-   
-    
+    color: #870a0a;
 }
 
 .modern-input {
@@ -35,106 +37,118 @@
     height: 50px;
     border: 5px solid transparent;
     border-radius: 30px;
-
     background:
-        linear-gradient(white, white) padding-box,
+        linear-gradient(#fff4e6, #fff4e6) padding-box,
         linear-gradient(
             to bottom,
-            rgb(227, 213, 255),
-            rgb(255, 231, 231)
+            #d97732,
+            #870a0a
         ) border-box;
-
     outline: none;
-    caret-color: rgb(255, 81, 0);
+    caret-color: #d97732;
     padding-left: 15px;
     letter-spacing: 0.8px;
-    color: rgb(19, 19, 19);
+    color: #870a0a;
     font-size: 13.4px;
-    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.075);
-    box-sizing: border-box;
+    box-shadow: 2px 2px 10px rgba(135, 10, 10, 0.075);
+}
+
+.modern-input::placeholder {
+    color: #870a0a;
+    opacity: 0.7;
 }
 
 .light-select {
     appearance: none;
     -webkit-appearance: none;
-
     width: 210px;
     height: 45px;
     padding: 8px 40px 8px 15px;
-
-    background-color: #f3edff;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b5b85' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-color: #fff4e6;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23870a0a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 15px center;
     background-size: 18px;
-
-    border: 1px solid #ded1f5;
+    border: 1px solid #d97732;
     border-radius: 25px;
-    color: #30283b;
+    color: #870a0a;
     font-size: 15px;
     cursor: pointer;
-    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.075);
+    box-shadow: 2px 2px 10px rgba(135, 10, 10, 0.075);
     transition: 300ms;
 }
 
 .light-select:hover {
-    background-color: #e9dfff;
-    border-color: #c6b1ed;
+    background-color: #f5dec4;
+    border-color: #d97732;
 }
 
 .light-select:focus {
     outline: none;
-    border-color: #b69ae8;
-    box-shadow: 0 0 0 3px rgba(182, 154, 232, 0.25);
+    border-color: #870a0a;
+    box-shadow: 0 0 0 3px rgba(217, 119, 50, 0.25);
 }
 
 .light-select option {
-    background-color: #ffffff;
-    color: #30283b;
+    background-color: #fff4e6;
+    color: #870a0a;
 }
 
 .glow-input {
-    margin-left: 5px;
+    margin: 5px;
     width: 100px;
     height: 34px;
     padding: 0 15px;
-    border: 2px solid #bf46ff;
+    border: 2px solid #870a0a;
     border-radius: 30px;
-    background: linear-gradient(120deg, #ffe1ed, #f0e0ff, #d9f5ff);
-    color: #252525;
+    background: linear-gradient(120deg, #870a0a, #a83a1d);
+    color: #fff4e6;
     outline: none;
     transition: 0.3s;
+    cursor: pointer;
 }
 
+.glow-input:hover,
 .glow-input:focus {
-    box-shadow: 0 0 10px #bf46ff;
+    background: #d97732;
+    border-color: #d97732;
+    color: #fff4e6;
+    box-shadow: 0 0 10px rgba(217, 119, 50, 0.5);
 }
 
-.cusbtncontainer{
+.cusbtncontainer {
+    display: flex;
+    justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     text-align: center;
-    margin-top: 10px;
-    margin-bottom: 20px;
+    margin: 10px auto 20px;
+    width: 90%;
 }
-.custxtcontainer{
+
+.custxtcontainer {
+    display: flex;
+    justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     text-align: center;
-     margin-left: 90px;
-     
+    gap: 10px;
+    width: 90%;
+    margin: 0 auto;
 }
 
 .striped-table {
-    align-items: center;
     text-align: center;
-    width: 60%;
+    width: 75%;
+    margin: 0 auto;
     border-collapse: separate;
     border-spacing: 0;
-    border: 3px solid #cc41b5;
+    border: 3px solid #870a0a;
     border-radius: 12px;
     overflow: hidden;
     font-size: 18px;
-    color: #30283b;
-    background: white;
+    color: #870a0a;
+    background: #fff4e6;
 }
 
 .striped-table th,
@@ -142,25 +156,26 @@
     padding: 10px 15px;
     text-align: left;
     white-space: nowrap;
-    color: #30283b;
-    border-bottom: 1px solid #ded1f5;
+    color: #870a0a;
+    border-bottom: 1px solid #d97732;
 }
 
 .striped-table th {
-    background: #e9dfff;
+    background: #870a0a;
+    color: #fff4e6;
     font-weight: 600;
 }
 
 .striped-table td:nth-child(odd) {
-    background: #f3edff;
+    background: #fff4e6;
 }
 
 .striped-table td:nth-child(even) {
-    background: #ffffff;
+    background: #f5dec4;
 }
 
 .striped-table tbody tr:hover td {
-    background: #e9dfff;
+    background: #f5dec4;
     transition: 0.2s;
 }
 
@@ -169,44 +184,194 @@
 }
 
 .table-wrapper {
-    
-    width: 100%;
+    width: 90%;
     overflow-x: auto;
     border-radius: 12px;
-    margin-left: 20%;
+    margin: 0 auto;
 }
 
-
-  hr {
+hr {
     border: 0;
     height: 2px;
-    background: #ded1f5;
+    background: #d97732;
 }
 
-.foodnames{
+.foodnames {
     text-align: center;
     color: #870a0a;
     font-size: 25px;
     margin: 20px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.cusName{
-    margin-left: 21%;
-    margin-bottom: 20px;
+.cusName {
+    width: 75%;
+    margin: 0 auto 20px;
     color: #870a0a;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.thankyou{
+.thankyou {
     text-align: center;
     color: #870a0a;
     font-size: 50px;
     margin: 50px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.credit{
+.credit {
     text-align: center;
-    color: #9c0050;
+    color: #870a0a;
+    margin-bottom: 15px;
+}
+
+@media screen and (max-width: 1024px) {
+    .mainTitle {
+        font-size: 65px;
+        letter-spacing: 7px;
+    }
+
+    .subtitles {
+        margin-left: 10%;
+        font-size: 36px;
+    }
+
+    .custxtcontainer {
+        width: 90%;
+        gap: 5px;
+    }
+
+    .striped-table {
+        width: 90%;
+    }
+
+    .cusName {
+        width: 90%;
+    }
+
+    .thankyou {
+        font-size: 40px;
+        margin: 35px 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .titlecontainer {
+        margin-bottom: 25px;
+        padding: 10px 0;
+    }
+
+    .mainTitle {
+        font-size: 48px;
+        letter-spacing: 4px;
+    }
+
+    .subtitles {
+        margin: 25px 0 20px;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .custxtcontainer {
+        width: 90%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .modern-input,
+    .light-select {
+        width: 100%;
+        margin: 0;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .cusbtncontainer {
+        width: 90%;
+        gap: 8px;
+    }
+
+    .glow-input {
+        margin: 0;
+        height: 36px;
+    }
+
+    .table-wrapper {
+        width: 95%;
+    }
+
+    .striped-table {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .striped-table th,
+    .striped-table td {
+        padding: 9px 12px;
+    }
+
+    .foodnames {
+        font-size: 22px;
+        margin: 15px;
+    }
+
+    .cusName {
+        width: 90%;
+        font-size: 23px;
+    }
+
+    .thankyou {
+        font-size: 30px;
+        margin: 30px 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .mainTitle {
+        font-size: 38px;
+        letter-spacing: 3px;
+    }
+
+    .subtitles {
+        font-size: 26px;
+    }
+
+    .custxtcontainer {
+        grid-template-columns: 1fr;
+        width: 85%;
+        gap: 12px;
+    }
+
+    .cusbtncontainer {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 85%;
+        gap: 8px;
+    }
+
+    .glow-input {
+        width: 100%;
+        padding: 0 8px;
+        font-size: 13px;
+    }
+
+    .custxtcontainer .glow-input {
+        height: 40px;
+    }
+
+    .striped-table {
+        font-size: 14px;
+    }
+
+    .striped-table th,
+    .striped-table td {
+        padding: 8px 10px;
+    }
+
+    .cusName {
+        font-size: 20px;
+    }
+
+    .thankyou {
+        font-size: 25px;
+        margin: 25px 12px;
+    }
 }

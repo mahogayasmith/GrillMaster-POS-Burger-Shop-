@@ -382,7 +382,7 @@ function generateBill() {
     tblbodyBill += `
         <tr>
             <td colspan="4">total</td>
-            <td>${total}</td>
+            <td>Rs.${total}</td>
         </tr>
     `;
     document.getElementById("tblbill").innerHTML = tblbodyBill;
